@@ -2,3 +2,5 @@
 
 SHA-256 values for the release archives:
 
+| Archive | SHA-256 |
+| --- | --- |
