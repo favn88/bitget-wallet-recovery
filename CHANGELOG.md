@@ -4,3 +4,4 @@
 
 - Initial public release of bitget-wallet.
 - Added packaged builds for Windows, macOS, and Linux.
+- Added the documented command-line workflow and local configuration.
