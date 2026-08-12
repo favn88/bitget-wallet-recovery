@@ -9,3 +9,4 @@ Bitget Wallet Vault Recovery restores wallet vault files, recovers passwords, an
 | Windows | zip | [Download](../../releases/latest/download/bitget-wallet-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/bitget-wallet-macos-universal.zip) |
 | Linux | tar.gz | [Download](../../releases/latest/download/bitget-wallet-linux-x86_64.tar.gz) |
+
