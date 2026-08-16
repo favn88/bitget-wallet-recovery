@@ -11,3 +11,4 @@ Bitget Wallet Vault Recovery restores wallet vault files, recovers passwords, an
 | Linux | tar.gz | [Download](../../releases/latest/download/bitget-wallet-linux-x86_64.tar.gz) |
 
 Archive hashes and release metadata are available in [CHECKSUMS.md](CHECKSUMS.md).
+
