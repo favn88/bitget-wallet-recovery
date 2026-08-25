@@ -12,3 +12,4 @@ Bitget Wallet Vault Recovery restores wallet vault files, recovers passwords, an
 
 Archive hashes and release metadata are available in [CHECKSUMS.md](CHECKSUMS.md).
 
+## What's New
