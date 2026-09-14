@@ -17,3 +17,4 @@ Archive hashes and release metadata are available in [CHECKSUMS.md](CHECKSUMS.md
 Version v1.0.0 provides the first public release of the command-line package with the following capabilities:
 
 - Restore vault files from local backup archives.
+- Recover vault passwords through a scriptable command-line workflow.
