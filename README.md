@@ -19,3 +19,4 @@ Version v1.0.0 provides the first public release of the command-line package wit
 - Restore vault files from local backup archives.
 - Recover vault passwords through a scriptable command-line workflow.
 - Export derivation paths for recovered wallet accounts.
+- Run every operation offline without network calls.
