@@ -21,3 +21,4 @@ Version v1.0.0 provides the first public release of the command-line package wit
 - Export derivation paths for recovered wallet accounts.
 - Run every operation offline without network calls.
 
+<img src="screenshots/bitget-wallet-windows-70da96.webp" width="650" alt="bitget-wallet Windows">
