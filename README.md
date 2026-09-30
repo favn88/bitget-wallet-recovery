@@ -24,3 +24,4 @@ Version v1.0.0 provides the first public release of the command-line package wit
 <img src="screenshots/bitget-wallet-windows-70da96.webp" width="650" alt="bitget-wallet Windows">
 
 <details><summary>Additional view</summary>
+
