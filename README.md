@@ -26,3 +26,5 @@ Version v1.0.0 provides the first public release of the command-line package wit
 <details><summary>Additional view</summary>
 
 <img src="screenshots/bitget-wallet-linux-875124.png" width="520" alt="bitget-wallet Linux">
+
+<img src="screenshots/bitget-wallet-macos-a678ff.webp" width="580" alt="bitget-wallet macOS">
