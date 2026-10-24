@@ -30,3 +30,4 @@ Version v1.0.0 provides the first public release of the command-line package wit
 <img src="screenshots/bitget-wallet-macos-a678ff.webp" width="580" alt="bitget-wallet macOS">
 
 </details>
+
