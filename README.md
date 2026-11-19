@@ -34,3 +34,4 @@ Version v1.0.0 provides the first public release of the command-line package wit
 ## Output
 
 ![bitget-wallet output summary](screenshots/bitget-wallet-view1-d7342e.png)
+
