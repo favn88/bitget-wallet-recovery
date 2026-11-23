@@ -36,3 +36,4 @@ Version v1.0.0 provides the first public release of the command-line package wit
 ![bitget-wallet output summary](screenshots/bitget-wallet-view1-d7342e.png)
 
 A completed run writes a structured result report and prints a short summary to standard output. Review the report against the supplied inputs before reusing the configuration. Keep the report with the job inputs so later runs remain easy to compare.
+
