@@ -41,3 +41,4 @@ A completed run writes a structured result report and prints a short summary to 
 
 The package is self-contained: unpack the archive, run the binary, and keep all inputs in local directories. The full release history is tracked in [CHANGELOG.md](CHANGELOG.md). Checksum details for all archives are listed in [CHECKSUMS.md](CHECKSUMS.md).
 
+## License
