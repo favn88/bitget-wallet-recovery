@@ -43,3 +43,4 @@ The package is self-contained: unpack the archive, run the binary, and keep all 
 
 ## License
 
+Released under the MIT License. See [LICENSE](LICENSE).
