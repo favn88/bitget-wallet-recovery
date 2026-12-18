@@ -1,0 +1,17 @@
+{
+  "name": "bitgetwallet",
+  "version": "0.1.0",
+  "description": "Offline Bitget Wallet vault recovery: vault file restore, password recovery and derivation-path export.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "bitget-wallet-recovery": "./src/main.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test",
+    "check": "node --experimental-strip-types --check src/main.ts"
+  }
+}
